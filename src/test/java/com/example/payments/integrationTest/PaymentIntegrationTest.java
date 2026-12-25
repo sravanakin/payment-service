@@ -1,4 +1,4 @@
-package com.example.payments;
+package com.example.payments.integrationTest;
 import org.junit.jupiter.api.Test;
 import org.springframework.boot.test.mock.mockito.MockBean;
 import org.springframework.security.oauth2.jwt.JwtDecoder;
